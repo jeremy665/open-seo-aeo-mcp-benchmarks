@@ -1,0 +1,7 @@
+metric_category,element,recommended_min,recommended_max,unit,editorial_rule,reference_tool
+serp_snippet,desktop_meta_description_width,600,920,pixels,avoid_mid_sentence_truncation_at_920px_desktop_limit,https://www.theseoagent.ai/features/meta-description-generator
+serp_snippet,desktop_title_tag_width,285,580,pixels,front_load_primary_topic_within_580px,https://www.theseoagent.ai/features/seo-title-generator
+readability,flesch_kincaid_grade_general_web,6.0,9.0,grade_level,simplify_top_5_hardest_sentences_over_25_words,https://www.theseoagent.ai/features/reading-level-checker
+readability,flesch_reading_ease_general_web,60,80,score_0_100,aim_for_plain_everyday_language_with_active_verbs,https://www.theseoagent.ai/features/reading-level-checker
+on_page_density,primary_term_keyword_density,0.5,2.0,percent,flag_stuffing_above_3_percent_check_2_and_3_word_ngrams,https://www.theseoagent.ai/features/keyword-density-checker
+url_hygiene,clean_url_slug_length,3,6,words,lowercase_hyphenated_descriptive_path_no_stopword_bloat,https://www.theseoagent.ai/features/slug-generator

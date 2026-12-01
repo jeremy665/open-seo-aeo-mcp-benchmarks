@@ -1,0 +1,5 @@
+connector_surface,transport_protocol,auth_standard,tool_count,primary_workflows,documentation_url
+claude_desktop_and_web,remote_streamable_http_mcp,oauth_2_1_pkce,23,gsc_queries_site_audits_keyword_volume_ai_visibility_cms_publish,https://www.theseoagent.ai/claude-seo-connector
+chatgpt_connector,remote_streamable_http_mcp,oauth_2_1_pkce,23,gsc_queries_site_audits_keyword_volume_ai_visibility_cms_publish,https://www.theseoagent.ai/chatgpt-seo-plugin
+cursor_and_ide_cli,stdio_and_remote_mcp,oauth_2_1_or_bearer,23,local_cli_theseoagent_mcp_audit_and_content_ops,https://www.theseoagent.ai/connect/mcp
+agent_skill_manifest,markdown_skill_spec,open_public_read,1,reusable_seo_aeo_audit_workflow_prompt,https://www.theseoagent.ai/skill
